@@ -44,4 +44,5 @@ AI 视频生成的提示词工作流（自有版）：写提示词 → 生成 �
 
 - 本项目自有化自 masonmosen 的 [muse-video-prompt-skill](https://github.com/masonmosen/muse-video-prompt-skill)（MIT），六段式模板与工作流骨架源自该仓库的实战沉淀；其六段式思想又源自 LuoJiangYong 的 [muse-video-skill](https://github.com/LuoJiangYong/muse-video-skill)（MIT），一并致谢。
 - 自有化处理：剥离原作者的个人默认项（如对白口音偏好）进部署配置，文档按自有口径重写，与上游脱钩独立维护。
+- 机制借鉴（只借思想、未搬代码）：分段实体依赖清单 + stale 失效标记 + 生成前规则自查闸门，思想源自 OpenMontage Drama Studio 的实体版本与失效标记做法（AGPL-3.0，未使用其代码）；实体母锚纪律（变体必须挂母表）借鉴 raonolje/AIMovieStorage（MIT）的母表锚点做法。
 - 许可证：MIT，原文见 `LICENSE`（含原作者版权声明）。
