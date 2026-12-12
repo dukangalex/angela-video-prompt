@@ -36,6 +36,10 @@ AI 视频生成的提示词工作流（自有版）：写提示词 → 生成 �
 - `references/cases/` — 案例库（核心资产，随用随长）
 - `bin/extract_frames.py` — ffmpeg 抽帧自查脚本（纯本地，无联网）
 
+## 安全说明
+
+本工作流只带一个小脚本 `bin/extract_frames.py`：只调用本地 `ffprobe`（读视频时长）与 `ffmpeg`（抽帧存 PNG），不联网、不下载、不读任何凭据，除指定的 PNG 帧外不写文件。不想跑脚本也可以：六段式模板与 `references/` 里的手工抽帧检查不依赖它。
+
 ## 致谢与许可
 
 - 本项目自有化自 masonmosen 的 [muse-video-prompt-skill](https://github.com/masonmosen/muse-video-prompt-skill)（MIT），六段式模板与工作流骨架源自该仓库的实战沉淀；其六段式思想又源自 LuoJiangYong 的 [muse-video-skill](https://github.com/LuoJiangYong/muse-video-skill)（MIT），一并致谢。
